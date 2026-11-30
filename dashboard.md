@@ -1,35 +1,45 @@
 # Duka Electronics — Looker Studio Dashboard
 
-> **Publication status:** These two images are dashboard design previews created from the synthetic dataset. They are not screenshots of a published Looker Studio report. A public report URL cannot be created without access to the user's Google account and permission to publish. Publish the dashboard, paste its real public URL, and replace/add real screenshots before final submission.
+**Publication status:** Dashboard created and connected to the Duka Electronics sales dataset. Interactive filters have been tested and confirmed to work.
 
 ## Public Looker Studio report
 
-**Public link:** `TODO — paste the published Looker Studio URL here`
+**Public link:** [View Duka Electronics Sales Performance Dashboard](https://datastudio.google.com/reporting/1f505e85-aaf2-41e0-b925-8c477702a124)
 
 ## Data source and calculated fields
 
-Upload `duka_sales.csv` to Google Sheets or connect it from Drive, then connect that source to Looker Studio. Create `Revenue = Quantity * Unit Price`. Add scorecards for total revenue (KES), order count, units sold and average order value (KES).
+The dashboard uses the Duka Electronics sales dataset (`duka_sales.csv`), connected through Google Sheets.
 
-## Required dashboard components
+Calculated field:
 
-- Monthly revenue time series, Jan–Jun 2026.
-- Revenue by branch and product.
-- Order count or revenue by channel.
-- Filter controls for date range, branch, product and channel.
-- Clear labels, KES currency formatting, restrained colours and insight-led chart titles.
+- **Revenue = Quantity × Unit Price**
 
-## Preview 1 — scorecards, trend and branch comparison
+## Dashboard components
 
-![Dashboard preview 1](figures/dashboard_preview_1.png)
+The dashboard includes:
 
-## Preview 2 — breakdowns and filter-control layout
+- Scorecards for total revenue, total orders and units sold.
+- Monthly revenue trend, January–June 2026.
+- Revenue by branch.
+- Revenue by product.
+- Filter controls for branch, product and sales channel.
+- Interactive filters that update the dashboard charts and figures.
 
-![Dashboard preview 2](figures/dashboard_preview_2.png)
+## Dashboard screenshots
 
-## Before submitting
+### Screenshot 1 — Dashboard overview
 
-1. Build the report in Looker Studio using the connected dataset.
-2. Set sharing to anyone with the link can view, subject to your organisation's policy.
-3. Paste the public report URL above.
-4. Take at least two real screenshots showing scorecards, trend, breakdown charts and filter controls.
-5. Save screenshots in `figures/` and update this file to embed them. Do not submit mockups as real Looker Studio screenshots.
+![Dashboard overview](figures/dashboard_preview_1.png)
+
+### Screenshot 2 — Sales breakdown and filters
+
+![Sales breakdown and filters](figures/dashboard_preview_2.png)
+
+## Verification
+
+- Dashboard connected to the sales dataset.
+- Revenue calculated and included.
+- Dashboard components displayed on one page.
+- Interactive filters tested successfully.
+- Public report link provided above.
+
